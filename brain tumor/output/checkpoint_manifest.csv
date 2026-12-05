@@ -1,0 +1,11 @@
+fold,model,checkpoint,best_params,inner_mean_macro_f1
+1,cnn,C:\Users\trizp\Documents\Personal Project\brain tumor\output\checkpoints\fold_01\cnn_best.pt,"{""learning_rate"": 0.001}",0.8076085886304591
+1,mlp_mixer,C:\Users\trizp\Documents\Personal Project\brain tumor\output\checkpoints\fold_01\mlp_mixer_best.pt,"{""learning_rate"": 0.005}",0.7668450000044221
+2,cnn,C:\Users\trizp\Documents\Personal Project\brain tumor\output\checkpoints\fold_02\cnn_best.pt,"{""learning_rate"": 0.001}",0.8177940364289417
+2,mlp_mixer,C:\Users\trizp\Documents\Personal Project\brain tumor\output\checkpoints\fold_02\mlp_mixer_best.pt,"{""learning_rate"": 0.005}",0.7887778026775832
+3,cnn,C:\Users\trizp\Documents\Personal Project\brain tumor\output\checkpoints\fold_03\cnn_best.pt,"{""learning_rate"": 0.001}",0.844238825251877
+3,mlp_mixer,C:\Users\trizp\Documents\Personal Project\brain tumor\output\checkpoints\fold_03\mlp_mixer_best.pt,"{""learning_rate"": 0.001}",0.7798750236732972
+4,cnn,C:\Users\trizp\Documents\Personal Project\brain tumor\output\checkpoints\fold_04\cnn_best.pt,"{""learning_rate"": 0.001}",0.8525752563501209
+4,mlp_mixer,C:\Users\trizp\Documents\Personal Project\brain tumor\output\checkpoints\fold_04\mlp_mixer_best.pt,"{""learning_rate"": 0.001}",0.7901221908860797
+5,cnn,C:\Users\trizp\Documents\Personal Project\brain tumor\output\checkpoints\fold_05\cnn_best.pt,"{""learning_rate"": 0.001}",0.8580088633519599
+5,mlp_mixer,C:\Users\trizp\Documents\Personal Project\brain tumor\output\checkpoints\fold_05\mlp_mixer_best.pt,"{""learning_rate"": 0.005}",0.78974876739708

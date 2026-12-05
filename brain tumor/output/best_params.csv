@@ -1,0 +1,11 @@
+fold,model,stage,inner_mean_macro_f1,best_params
+1,cnn,final,0.8076085886304591,"{""learning_rate"": 0.001}"
+1,mlp_mixer,final,0.7668450000044221,"{""learning_rate"": 0.005}"
+2,cnn,final,0.8177940364289417,"{""learning_rate"": 0.001}"
+2,mlp_mixer,final,0.7887778026775832,"{""learning_rate"": 0.005}"
+3,cnn,final,0.844238825251877,"{""learning_rate"": 0.001}"
+3,mlp_mixer,final,0.7798750236732972,"{""learning_rate"": 0.001}"
+4,cnn,final,0.8525752563501209,"{""learning_rate"": 0.001}"
+4,mlp_mixer,final,0.7901221908860797,"{""learning_rate"": 0.001}"
+5,cnn,final,0.8580088633519599,"{""learning_rate"": 0.001}"
+5,mlp_mixer,final,0.78974876739708,"{""learning_rate"": 0.005}"
